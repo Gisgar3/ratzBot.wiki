@@ -28,4 +28,27 @@ if (message.content.startsWith("/ratz steamuserinfo ") {
      // Do something  
 }
 ```
-This will let **ratzBot** know that it is a command with user-preference values and will then ``slice`` out the command itself and leave just the user value (which will later be used within the code execution.)
+This will let **ratzBot** know that it is a command with user-preference values and will then ``slice`` out the command itself and leave just the user value (which will later be used within the code execution.)  
+# Release Records 
+|Command              |Present Since|
+|:-------------------:|:-----------:|
+|/ratz showcommands   |v2.2.6       |
+|/ratz steamuserinfo  |v2.2.6       |
+|/ratz slimedog       |v2.2.6       |
+|/ratz discorduserinfo|v2.2.6       |
+|/ratz botinfo        |v2.2.6       |
+|/ratz releaseinfo    |v2.3.0       |
+|/ratz play           |v2.4.0       |
+|/ratz stop           |v2.4.0       |
+|/ratz btcinfo        |v2.5.0       |
+|/ratz ratcoininfo    |v2.5.0       |
+|/ratz laststream     |v2.5.1       |
+
+|File                    |Present Since|
+|:----------------------:|:-----------:|
+|approvedmessage.ratz    |v2.2.6       |
+|bannedmessages.ratz     |v2.2.6       |
+|bannedusers.ratz        |v2.2.6       |
+|errors.ratz             |v2.2.6       |
+|users.ratz              |v2.2.6       |
+|removedauthmessages.ratz|v2.4.1       |
