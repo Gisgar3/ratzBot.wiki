@@ -18,18 +18,32 @@
 **ratzBot** checks messages in Discord by using ``if`` statements. For example:  
 ```javascript
 if (message.content.toString() == "/ratz showcommands") {
-     // Do something  
+    // Do something  
 }
 ```
 **ratzBot** will check each chat message and see if it equals ``/ratz showcommands`` and if it does, it will run the code given within the statement. Some commands *also* require user-preference values; for example:  
 
 ```javascript
 if (message.content.startsWith("/ratz steamuserinfo ") {  
-     var result = message.content.slice(20);  
-     // Do something  
+    var result = message.content.slice(20);  
+    // Do something  
 }
 ```
 This will let **ratzBot** know that it is a command with user-preference values and will then ``slice`` out the command itself and leave just the user value (which will later be used within the code execution.)  
+# Welcome and Goodbye Structure  
+**ratzBot** welcomes members and says goodbye to members using a specific structure of code. Using the ``guildMemberAdd`` and ``guildMemberRemove`` events from **Discord.JS**, we can execute certain pieces of code when someone enters or leaves the server. For example:  
+```javascript  
+const Discord = require("discord.js");
+const bot = new Discord.Client();
+
+bot.on("guildMemberAdd", (member) => {
+    // Do something when someone enters the server
+}
+
+bot.on("guildMemberRemove", (member) => {
+    // Do something when someone leaves the server
+}
+```
 # Release Records 
 |Command              |Present Since|
 |:-------------------:|:-----------:|
