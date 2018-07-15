@@ -1,4 +1,5 @@
 *This page is meant as a reference for authorized developers of **ratzBot**.*  
+*<a href="https://github.com/discordjs/discord.js/">Discord.JS</a> is used to help develop **ratzBot**.*
 # File Information and Reference  
 **ratzBot** was developed to record information by appending data to specific files (which are excluded from public releases.) This is a list of files excluded and their main purpose:  
 
