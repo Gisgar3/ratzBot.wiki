@@ -58,6 +58,8 @@ bot.on("guildMemberRemove", (member) => {
 |/ratz btcinfo        |v2.5.0       |
 |/ratz ratcoininfo    |v2.5.0       |
 |/ratz laststream     |v2.5.1       |
+|/ratz gituserinfo    |v2.6.0-RC    |
+|/ratz gitrepoinfo    |v2.6.0-RC    |
 
 |File                    |Present Since|
 |:----------------------:|:-----------:|
