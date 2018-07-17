@@ -1,9 +1,9 @@
 ###### JavaScript 
   * [File Information](https://github.com/Gisgar3/ratzBot/wiki/Authorized-Developer-Documentation-(JavaScript)#file-information-and-reference)
-  * [Message Structure](https://github.com/Gisgar3/ratzBot/wiki/Authorized-Developer-Documentation#message-content-structure)
-  * [Welcome/Goodbye Structure](https://github.com/Gisgar3/ratzBot/wiki/Authorized-Developer-Documentation#welcome-and-goodbye-structure)
-  * [Release Records](https://github.com/Gisgar3/ratzBot/wiki/Authorized-Developer-Documentation#release-records)
-  * [Testing Periods](https://github.com/Gisgar3/ratzBot/wiki/Authorized-Developer-Documentation#testing-periods)  
+  * [Message Structure](https://github.com/Gisgar3/ratzBot/wiki/Authorized-Developer-Documentation-(JavaScript)#message-content-structure)
+  * [Welcome/Goodbye Structure](https://github.com/Gisgar3/ratzBot/wiki/Authorized-Developer-Documentation-(JavaScript)#welcome-and-goodbye-structure)
+  * [Release Records](https://github.com/Gisgar3/ratzBot/wiki/Authorized-Developer-Documentation-(JavaScript)#release-records)
+  * [Testing Periods](https://github.com/Gisgar3/ratzBot/wiki/Authorized-Developer-Documentation-(JavaScript)#testing-periods)  
 ###### TypeScript
 
 
