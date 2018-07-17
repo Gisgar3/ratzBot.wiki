@@ -1,9 +1,9 @@
 * Home
 * Authorized Developers  
   * [File Information](https://github.com/Gisgar3/ratzBot/wiki/Authorized-Developer-Documentation#file-information-and-reference)
-  * [Message Structure](https://github.com/Gisgar3/ratzBot/wiki/Authorized-Developer-Documentation#file-information-and-reference)
-  * [Welcome/Goodbye Structure](https://github.com/Gisgar3/ratzBot/wiki/Authorized-Developer-Documentation#file-information-and-reference)
-  * [Release Records](https://github.com/Gisgar3/ratzBot/wiki/Authorized-Developer-Documentation#file-information-and-reference)
-  * [Testing Periods](https://github.com/Gisgar3/ratzBot/wiki/Authorized-Developer-Documentation#file-information-and-reference)
+  * [Message Structure](https://github.com/Gisgar3/ratzBot/wiki/Authorized-Developer-Documentation#message-content-structure)
+  * [Welcome/Goodbye Structure](https://github.com/Gisgar3/ratzBot/wiki/Authorized-Developer-Documentation#welcome-and-goodbye-structure)
+  * [Release Records](https://github.com/Gisgar3/ratzBot/wiki/Authorized-Developer-Documentation#release-records)
+  * [Testing Periods](https://github.com/Gisgar3/ratzBot/wiki/Authorized-Developer-Documentation#testing-periods)
 
 
