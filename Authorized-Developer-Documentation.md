@@ -69,3 +69,10 @@ bot.on("guildMemberRemove", (member) => {
 |errors.ratz             |v2.2.6       |
 |users.ratz              |v2.2.6       |
 |removedauthmessages.ratz|v2.4.1       |
+
+# Testing Periods 
+*Timestamps for **Beta**, **Alpha**, and **Release Candidate** testing.*  
+
+|Version  |Starts |Ends   |
+|:-------:|:-----:|:-----:|
+|v2.6.0-RC|7/16/18|7/18/18|
