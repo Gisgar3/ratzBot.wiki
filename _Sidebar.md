@@ -4,6 +4,6 @@
   * [Welcome/Goodbye Structure](https://github.com/Gisgar3/ratzBot/wiki/Authorized-Developer-Documentation-(JavaScript)#welcome-and-goodbye-structure)
   * [Release Records](https://github.com/Gisgar3/ratzBot/wiki/Authorized-Developer-Documentation-(JavaScript)#release-records)
   * [Testing Periods](https://github.com/Gisgar3/ratzBot/wiki/Authorized-Developer-Documentation-(JavaScript)#testing-periods)  
-###### TypeScript
+###### TypeScript Documentation
 
 
