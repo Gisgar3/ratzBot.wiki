@@ -1,5 +1,3 @@
-* [Home](https://github.com/Gisgar3/ratzBot/wiki/Home)
-* Authorized Developers 
   ###### JavaScript 
   * [File Information](https://github.com/Gisgar3/ratzBot/wiki/Authorized-Developer-Documentation#file-information-and-reference)
   * [Message Structure](https://github.com/Gisgar3/ratzBot/wiki/Authorized-Developer-Documentation#message-content-structure)
