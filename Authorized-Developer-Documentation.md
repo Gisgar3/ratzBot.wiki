@@ -75,4 +75,4 @@ bot.on("guildMemberRemove", (member) => {
 
 |Version  |Starts |Ends   |
 |:-------:|:-----:|:-----:|
-|v2.6.0-RC|7/16/18|7/18/18|
+|v2.6.0-RC|7/16/18|7/17/18|
