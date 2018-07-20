@@ -14,6 +14,8 @@
 **`./exclude/removedauthmessages.ratz`** | Messages that were removed from un-authorized users.  
 
 **`./exclude/users.ratz`** | Users that have been authorized to message channels.  
+
+**`./exclude/eventuserlist.ratz`** | Users that have joined an active event.
 # Message Content Structure  
 **ratzBot** checks messages in Discord by using ``if`` statements. For example:  
 ```javascript
@@ -60,6 +62,8 @@ bot.on("guildMemberRemove", (member) => {
 |/ratz laststream     |v2.5.1       |
 |/ratz gituserinfo    |v2.6.0-RC    |
 |/ratz gitrepoinfo    |v2.6.0-RC    |
+|/ratz joinactiveevent|v2.7.0-RC    |
+|/ratz showactiveevent|v2.7.0-RC    |
 
 |File                    |Present Since|
 |:----------------------:|:-----------:|
@@ -69,6 +73,7 @@ bot.on("guildMemberRemove", (member) => {
 |errors.ratz             |v2.2.6       |
 |users.ratz              |v2.2.6       |
 |removedauthmessages.ratz|v2.4.1       |
+|eventuserlist.ratz      |v2.7.0-RC    |
 
 # Testing Periods 
 *Timestamps for **Beta**, **Alpha**, and **Release Candidate** testing.*  
@@ -76,3 +81,4 @@ bot.on("guildMemberRemove", (member) => {
 |Version  |Starts |Ends   |
 |:-------:|:-----:|:-----:|
 |v2.6.0-RC|7/16/18|7/17/18|
+|v2.7.0-RC|7/20/18|7/21/18|
