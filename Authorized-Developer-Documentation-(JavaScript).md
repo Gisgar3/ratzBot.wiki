@@ -46,6 +46,16 @@ bot.on("guildMemberRemove", (member) => {
     // Do something when someone leaves the server
 }
 ```
+# Authentication  
+**ratzBot** authenticates with the Discord servers by using a login-token (or client key) given by our authorized application on Discord's website. Logging into their servers requires us to run the ``bot.login()`` function provided by the **Discord.JS** library. For example:  
+```javascript
+const Discord = require("discord.js");
+const bot = new Discord.Client();
+var client_key = // A login-token
+
+bot.login(client_key);
+```  
+This block of code will log **ratzBot** onto Discord's servers by using the login-token that is defined as the ``client_key`` variable.
 # Release Records 
 |Command              |Present Since|
 |:-------------------:|:-----------:|
