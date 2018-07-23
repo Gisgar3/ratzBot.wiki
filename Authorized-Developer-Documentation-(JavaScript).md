@@ -91,4 +91,4 @@ This block of code will log **ratzBot** onto Discord's servers by using the logi
 |Version  |Starts |Ends   |
 |:-------:|:-----:|:-----:|
 |v2.6.0-RC|7/16/18|7/17/18|
-|v2.7.0-RC|7/20/18|7/21/18|
+|v2.7.0-RC|7/20/18|7/22/18|
