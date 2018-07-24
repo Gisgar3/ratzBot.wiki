@@ -10,3 +10,4 @@ When **ratzBot** runs into an error, error codes are ran and shown to the user t
 |RATZx0000006|GitHub API Issue    |
 |RATZx0000007|Steamworks API Issue|
 |RATZx0000008|Unknown Discord ID  |
+|RATZx0000009|WebSocket Issue     |
