@@ -9,7 +9,7 @@
 
 **`./exclude/bannedusers.ratz`** | Users banned from messaging channels.  
 
-**`./exclude/errors.ratz`** | Errors returned by **ratzBot**; currently only relates to *WebSocket* connection errors.  
+**`./exclude/errors.ratz`** | Errors returned by **ratzBot**; includes error codes and error types. 
 
 **`./exclude/removedauthmessages.ratz`** | Messages that were removed from un-authorized users.  
 
