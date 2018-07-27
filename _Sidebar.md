@@ -7,5 +7,21 @@
   * [Testing Periods](https://github.com/Gisgar3/ratzBot/wiki/Authorized-Developer-Documentation-(JavaScript)#testing-periods)
 ###### Error Codes
   * [Code List](https://github.com/Gisgar3/ratzBot/wiki/Error-Codes#code-list)
+###### Changelogs
+  * **v3**
+    * [v3.0.0](https://github.com/Gisgar3/ratzBot/releases/tag/v3.0.0)
+    * [v3.0.0-Beta](https://github.com/Gisgar3/ratzBot/releases/tag/v3.0.0-Beta)
+  * **v2**
+    * [v2.7.0](https://github.com/Gisgar3/ratzBot/releases/tag/v2.7.0)
+    * [v2.7.0-RC](https://github.com/Gisgar3/ratzBot/releases/tag/v2.7.0-RC)
+    * [v2.6.0](https://github.com/Gisgar3/ratzBot/releases/tag/v2.6.0)
+    * [v2.6.0-RC](https://github.com/Gisgar3/ratzBot/releases/tag/v2.6.0-RC)
+    * [v2.5.1](https://github.com/Gisgar3/ratzBot/releases/tag/v2.5.1)
+    * [v2.5.0](https://github.com/Gisgar3/ratzBot/releases/tag/v2.5.0)
+    * [v2.4.1](https://github.com/Gisgar3/ratzBot/releases/tag/v2.4.1)
+    * [v2.4.0](https://github.com/Gisgar3/ratzBot/releases/tag/v2.4.0)
+    * [v2.3.1](https://github.com/Gisgar3/ratzBot/releases/tag/v2.3.1)
+    * [v2.3.0](https://github.com/Gisgar3/ratzBot/releases/tag/v2.3.0)
+    * [v2.2.6](https://github.com/Gisgar3/ratzBot/releases/tag/v2.2.6)
 
 
