@@ -5,6 +5,7 @@
   * [Authentication](https://github.com/Gisgar3/ratzBot/wiki/Authorized-Developer-Documentation-(JavaScript)#authentication)
   * [Release Records](https://github.com/Gisgar3/ratzBot/wiki/Authorized-Developer-Documentation-(JavaScript)#release-records)
   * [Testing Periods](https://github.com/Gisgar3/ratzBot/wiki/Authorized-Developer-Documentation-(JavaScript)#testing-periods)
+  * [Deprecated](https://github.com/Gisgar3/ratzBot/wiki/Authorized-Developer-Documentation-(JavaScript)#deprecated)
 ###### Error Codes
   * [Code List](https://github.com/Gisgar3/ratzBot/wiki/Error-Codes#code-list)
 ###### Changelogs
