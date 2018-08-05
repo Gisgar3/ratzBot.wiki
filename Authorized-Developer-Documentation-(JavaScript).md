@@ -11,7 +11,7 @@
 
 **`./exclude/errors.ratz`** | Errors returned by **ratzBot**; includes error codes and error types. 
 
-**`./exclude/removedauthmessages.ratz`** | Messages that were removed from un-authorized users.  
+**`./exclude/removedauthmessages.json`** | Messages that were removed from un-authorized users.  
 
 **`./exclude/users.ratz`** | Users that have been authorized to message channels.  
 
