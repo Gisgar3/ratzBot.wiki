@@ -57,6 +57,9 @@ bot.login(client_key);
 ```  
 This block of code will log **ratzBot** onto Discord's servers by using the login-token that is defined as the ``client_key`` variable.
 # Release Records 
+*Commands labeled ``DM`` are only accessible via DM-Channels*  
+*Files labeled with a ``DEPRECATED`` file version are no longer used*
+
 |Command              |Present Since|
 |:-------------------:|:-----------:|
 |/ratz showcommands   |v2.2.6       |
@@ -74,6 +77,7 @@ This block of code will log **ratzBot** onto Discord's servers by using the logi
 |/ratz gitrepoinfo    |v2.6.0-RC    |
 |/ratz joinactiveevent|v2.7.0-RC    |
 |/ratz showactiveevent|v2.7.0-RC    |
+|[DM] /ratz getremovedmessages|v3.1.0|
 
 |File                    |Present Since|
 |:----------------------:|:-----------:|
@@ -82,8 +86,10 @@ This block of code will log **ratzBot** onto Discord's servers by using the logi
 |bannedusers.ratz        |v2.2.6       |
 |errors.ratz             |v2.2.6       |
 |users.ratz              |v2.2.6       |
-|removedauthmessages.ratz|v2.4.1       |
+|[DEPRECATED] removedauthmessages.ratz|v2.4.1       |
 |eventuserlist.ratz      |v2.7.0-RC    |
+|removedauthmessages.json|v3.1.0|
+|adverts.json|v3.1.0|
 
 # Testing Periods 
 *Timestamps for **Beta**, **Alpha**, and **Release Candidate** testing.*  
@@ -93,6 +99,3 @@ This block of code will log **ratzBot** onto Discord's servers by using the logi
 |v2.6.0-RC|7/16/18|7/17/18|
 |v2.7.0-RC|7/20/18|7/22/18|
 |v3.0.0-Beta|7/22/18|7/25/18|
-
-# DEPRECATED
-FILE INFORMATION | **`./exclude/removedauthmessages.json`** | Messages that were removed from un-authorized users.
