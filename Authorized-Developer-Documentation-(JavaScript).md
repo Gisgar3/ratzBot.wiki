@@ -58,7 +58,7 @@ bot.login(client_key);
 This block of code will log **ratzBot** onto Discord's servers by using the login-token that is defined as the ``client_key`` variable.
 # Release Records 
 *Commands labeled ``DM`` are only accessible via DM-Channels*  
-*Files labeled with a ``DEPRECATED`` file version are no longer used*
+*Files labeled ``DEPRECATED`` are no longer used in newer versions*
 
 |Command              |Present Since|
 |:-------------------:|:-----------:|
