@@ -9,6 +9,7 @@
   * [Code List](https://github.com/Gisgar3/ratzBot/wiki/Error-Codes#code-list)
 ###### Changelogs
   * **v3**
+    * [v3.1.1](https://github.com/Gisgar3/ratzBot/releases/tag/v3.1.1)
     * [v3.1.0](https://github.com/Gisgar3/ratzBot/releases/tag/v3.1.0)
     * [v3.0.0](https://github.com/Gisgar3/ratzBot/releases/tag/v3.0.0)
     * [v3.0.0-Beta](https://github.com/Gisgar3/ratzBot/releases/tag/v3.0.0-Beta)
