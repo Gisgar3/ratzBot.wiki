@@ -15,7 +15,9 @@
 
 **`./exclude/users.ratz`** | Users that have been authorized to message channels.  
 
-**`./exclude/eventuserlist.ratz`** | Users that have joined an active event.
+**`./exclude/eventuserlist.ratz`** | Users that have joined an active event.  
+
+**`./exclude/adverts.json`** | Advertisement data for the advertisement system.
 # Message Content Structure  
 **ratzBot** checks messages in Discord by using ``if`` statements. For example:  
 ```javascript
