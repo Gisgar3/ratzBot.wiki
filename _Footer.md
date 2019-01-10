@@ -1,1 +1,1 @@
-Copyright (c) <a href="https://github.com/Gisgar3">Gavin Isgar</a> 2017-2018
+Copyright (c) <a href="https://github.com/Gisgar3">Gavin Isgar</a> 2017-2019
