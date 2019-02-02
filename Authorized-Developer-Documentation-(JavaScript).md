@@ -80,6 +80,7 @@ This block of code will log **ratzBot** onto Discord's servers by using the logi
 |/ratz joinactiveevent|v2.7.0-RC    |
 |/ratz showactiveevent|v2.7.0-RC    |
 |[DM] /ratz getremovedmessages|v3.1.0|
+|/ratz machineinfo|v4.0.0-Alpha|
 
 |File                    |Present Since|
 |:----------------------:|:-----------:|
