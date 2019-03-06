@@ -8,6 +8,8 @@
 ###### Error Codes
   * [Code List](https://github.com/Gisgar3/ratzBot/wiki/Error-Codes#code-list)
 ###### Changelogs
+  * **v4**
+    * [v4.0.0-Alpha](https://github.com/Gisgar3/ratzBot/releases/tag/v4.0.0-Alpha)
   * **v3**
     * [v3.1.1](https://github.com/Gisgar3/ratzBot/releases/tag/v3.1.1)
     * [v3.1.0](https://github.com/Gisgar3/ratzBot/releases/tag/v3.1.0)
